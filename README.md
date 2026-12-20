@@ -27,7 +27,7 @@ jobs:
   tests:
     name: Run integration tests
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       # … whatever other steps you need to run your tests
 
   workflow-keepalive:
@@ -36,5 +36,5 @@ jobs:
     permissions:
       actions: write
     steps:
-      - uses: liskin/gh-workflow-keepalive@v1
+      - uses: lgmorand/gh-workflow-keepalive@v1
 ```
